@@ -1,0 +1,42 @@
+{
+  "g_eye": {
+    "en": "Moments",
+    "fr": "Moments",
+    "ar": "لحظات"
+  },
+  "g_h": {
+    "en": "From sunset to midnight",
+    "fr": "Du coucher du soleil à minuit",
+    "ar": "من الغروب إلى منتصف الليل"
+  },
+  "photos": [
+    {
+      "file": "/img/pool.jpg",
+      "alt": "Cocktails at the pool"
+    },
+    {
+      "file": "/img/day.jpg",
+      "alt": "Shake & Glow bar set up in a hotel garden"
+    },
+    {
+      "file": "/img/glow.mp4",
+      "alt": "The bar glowing green at night"
+    },
+    {
+      "file": "/img/night.jpg",
+      "alt": "Cocktail bar at night"
+    },
+    {
+      "file": "/img/setup.jpg",
+      "alt": "Bar ready for guests"
+    },
+    {
+      "file": "/img/night2.jpg",
+      "alt": "Bartenders at a night event"
+    },
+    {
+      "file": "/img/day2.jpg",
+      "alt": "Shake & Glow sign on the bar"
+    }
+  ]
+}

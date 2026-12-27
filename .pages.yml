@@ -1,0 +1,889 @@
+media:
+  - name: "medias"
+    label: "Photos et vidéos"
+    input: "img"
+    output: "/img"
+    extensions:
+      - "jpg"
+      - "jpeg"
+      - "png"
+      - "webp"
+      - "mp4"
+    rename: "safe"
+    maxsize: "12MB"
+settings:
+  content:
+    merge: true
+  commit:
+    identity: "user"
+content:
+  - name: "accueil"
+    label: "1. Accueil (haut de page)"
+    type: "file"
+    path: "content/accueil.json"
+    format: "json"
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: "image"
+        label: "Grande photo"
+        type: "image"
+        required: true
+        description: "Aussi utilisée derrière la section contact."
+        options:
+          media: "medias"
+          extensions:
+            - "jpg"
+            - "jpeg"
+            - "png"
+            - "webp"
+      - name: "hero_eye"
+        label: "Petit titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "hero_lead"
+        label: "Texte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+      - name: "cta_book"
+        label: "Bouton WhatsApp"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "cta_menu"
+        label: "Bouton carte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+  - name: "evenements"
+    label: "2. Événements"
+    type: "file"
+    path: "content/evenements.json"
+    format: "json"
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: "ev_eye"
+        label: "Petit titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "ev_h"
+        label: "Grand titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "ev_p"
+        label: "Texte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+      - name: "o1"
+        label: "Case 1 : titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "o1p"
+        label: "Case 1 : texte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+      - name: "o2"
+        label: "Case 2 : titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "o2p"
+        label: "Case 2 : texte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+      - name: "o3"
+        label: "Case 3 : titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "o3p"
+        label: "Case 3 : texte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+      - name: "o4"
+        label: "Case 4 : titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "o4p"
+        label: "Case 4 : texte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+  - name: "equipe"
+    label: "3. Qui sommes-nous"
+    type: "file"
+    path: "content/equipe.json"
+    format: "json"
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: "ab_eye"
+        label: "Petit titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "ab_h"
+        label: "Grand titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "ab_p1"
+        label: "Texte 1"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+      - name: "ab_p2"
+        label: "Texte 2"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+      - name: "images"
+        label: "Photos"
+        type: "object"
+        fields:
+          - name: "team1"
+            label: "Grande photo"
+            type: "image"
+            required: true
+            options:
+              media: "medias"
+              extensions:
+                - "jpg"
+                - "jpeg"
+                - "png"
+                - "webp"
+          - name: "team2"
+            label: "Petite photo 1"
+            type: "image"
+            required: true
+            options:
+              media: "medias"
+              extensions:
+                - "jpg"
+                - "jpeg"
+                - "png"
+                - "webp"
+          - name: "team3"
+            label: "Petite photo 2"
+            type: "image"
+            required: true
+            options:
+              media: "medias"
+              extensions:
+                - "jpg"
+                - "jpeg"
+                - "png"
+                - "webp"
+      - name: "person1"
+        label: "Personne 1"
+        type: "object"
+        fields:
+          - name: "name"
+            label: "Prénom"
+            type: "string"
+            required: true
+          - name: "role"
+            label: "Fonction"
+            type: "object"
+            fields:
+              - name: "fr"
+                label: "Français"
+                type: "string"
+                required: true
+              - name: "ar"
+                label: "العربية"
+                type: "string"
+              - name: "en"
+                label: "English (vide = français)"
+                type: "string"
+          - name: "instagram"
+            label: "Instagram (sans @)"
+            type: "string"
+            required: true
+            pattern:
+              regex: "^[A-Za-z0-9._]+$"
+              message: "Seulement le nom, sans @ ni lien"
+      - name: "person2"
+        label: "Personne 2"
+        type: "object"
+        fields:
+          - name: "name"
+            label: "Prénom"
+            type: "string"
+            required: true
+          - name: "role"
+            label: "Fonction"
+            type: "object"
+            fields:
+              - name: "fr"
+                label: "Français"
+                type: "string"
+                required: true
+              - name: "ar"
+                label: "العربية"
+                type: "string"
+              - name: "en"
+                label: "English (vide = français)"
+                type: "string"
+          - name: "instagram"
+            label: "Instagram (sans @)"
+            type: "string"
+            required: true
+            pattern:
+              regex: "^[A-Za-z0-9._]+$"
+              message: "Seulement le nom, sans @ ni lien"
+  - name: "carte"
+    label: "4. Carte sans alcool"
+    type: "file"
+    path: "content/carte.json"
+    format: "json"
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: "drinks"
+        label: "Boissons"
+        type: "object"
+        description: "Le plus joli : 4, 8, 12 ou 16 boissons (4 par ligne)."
+        list:
+          min: 4
+          max: 16
+          collapsible:
+            collapsed: true
+            summary: "{index}. {fields.name}"
+        fields:
+          - name: "name"
+            label: "Nom"
+            type: "string"
+            required: true
+          - name: "ingredients"
+            label: "Ingrédients"
+            type: "object"
+            fields:
+              - name: "fr"
+                label: "Français"
+                type: "string"
+                required: true
+              - name: "ar"
+                label: "العربية"
+                type: "string"
+              - name: "en"
+                label: "English (vide = français)"
+                type: "string"
+          - name: "note"
+            label: "Style"
+            type: "object"
+            fields:
+              - name: "fr"
+                label: "Français"
+                type: "string"
+                required: true
+              - name: "ar"
+                label: "العربية"
+                type: "string"
+              - name: "en"
+                label: "English (vide = français)"
+                type: "string"
+      - name: "m_eye"
+        label: "Petit titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "m_h"
+        label: "Grand titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "m_p"
+        label: "Texte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+  - name: "signature"
+    label: "5. Cocktails signature"
+    type: "file"
+    path: "content/signature.json"
+    format: "json"
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: "image"
+        label: "Photo"
+        type: "image"
+        required: true
+        options:
+          media: "medias"
+          extensions:
+            - "jpg"
+            - "jpeg"
+            - "png"
+            - "webp"
+      - name: "drinks"
+        label: "Cocktails"
+        type: "object"
+        description: "Le plus joli : environ 4 cocktails."
+        list:
+          min: 1
+          max: 8
+          collapsible:
+            collapsed: true
+            summary: "{index}. {fields.name}"
+        fields:
+          - name: "name"
+            label: "Nom"
+            type: "string"
+            required: true
+          - name: "text"
+            label: "Description"
+            type: "object"
+            fields:
+              - name: "fr"
+                label: "Français"
+                type: "string"
+                required: true
+              - name: "ar"
+                label: "العربية"
+                type: "string"
+              - name: "en"
+                label: "English (vide = français)"
+                type: "string"
+      - name: "s_eye"
+        label: "Petit titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "s_note"
+        label: "Remarque"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+  - name: "galerie"
+    label: "6. Galerie"
+    type: "file"
+    path: "content/galerie.json"
+    format: "json"
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: "photos"
+        label: "Photos et vidéo"
+        type: "object"
+        description: "Toujours 7 cases. Changez la photo dans une case ou déplacez les cases. Cases hautes : 1 et 3. Cases larges : 2, 6 et 7."
+        list:
+          min: 7
+          max: 7
+          collapsible:
+            collapsed: true
+            summary: "{index}. {fields.alt}"
+        fields:
+          - name: "file"
+            label: "Photo ou vidéo"
+            type: "file"
+            required: true
+            options:
+              media: "medias"
+          - name: "alt"
+            label: "Courte description (pour Google et les aveugles)"
+            type: "string"
+      - name: "g_eye"
+        label: "Petit titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "g_h"
+        label: "Grand titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+  - name: "reservation"
+    label: "7. Réservation"
+    type: "file"
+    path: "content/reservation.json"
+    format: "json"
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: "h_eye"
+        label: "Petit titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "h_h"
+        label: "Grand titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "st1"
+        label: "Étape 1 : titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "st1p"
+        label: "Étape 1 : texte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+      - name: "st2"
+        label: "Étape 2 : titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "st2p"
+        label: "Étape 2 : texte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+      - name: "st3"
+        label: "Étape 3 : titre"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "st3p"
+        label: "Étape 3 : texte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+      - name: "c_h"
+        label: "Slogan"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "c_p"
+        label: "Texte contact"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "text"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "text"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "text"
+  - name: "contact"
+    label: "8. WhatsApp et Instagram"
+    type: "file"
+    path: "content/contact.json"
+    format: "json"
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: "whatsapp"
+        label: "Numéro WhatsApp"
+        type: "string"
+        required: true
+        description: "Avec 216, sans + et sans espaces. Exemple : 21654952209"
+        pattern:
+          regex: "^[1-9][0-9]{7,14}$"
+          message: "Seulement des chiffres, avec 216 au début"
+      - name: "message"
+        label: "Message déjà écrit dans WhatsApp"
+        type: "string"
+        required: true
+      - name: "instagram"
+        label: "Instagram (sans @)"
+        type: "string"
+        required: true
+        pattern:
+          regex: "^[A-Za-z0-9._]+$"
+          message: "Seulement le nom, sans @ ni lien"
+  - name: "navigation"
+    label: "9. Menu du site"
+    type: "file"
+    path: "content/navigation.json"
+    format: "json"
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: "nav_events"
+        label: "Événements"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "nav_menu"
+        label: "Carte"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "nav_gallery"
+        label: "Galerie"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"
+      - name: "nav_book"
+        label: "Réserver"
+        type: "object"
+        fields:
+          - name: "fr"
+            label: "Français"
+            type: "string"
+            required: true
+          - name: "ar"
+            label: "العربية"
+            type: "string"
+          - name: "en"
+            label: "English (vide = français)"
+            type: "string"

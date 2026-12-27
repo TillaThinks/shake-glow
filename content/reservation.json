@@ -1,0 +1,52 @@
+{
+  "h_eye": {
+    "en": "How it works",
+    "fr": "Comment ça marche",
+    "ar": "كيف يتم الحجز"
+  },
+  "h_h": {
+    "en": "Booking is easy",
+    "fr": "Réserver, c'est simple",
+    "ar": "الحجز سهل"
+  },
+  "st1": {
+    "en": "Write to us",
+    "fr": "Écrivez-nous",
+    "ar": "راسلونا"
+  },
+  "st1p": {
+    "en": "Tell us the date, the place and roughly how many guests you expect.",
+    "fr": "Dites-nous la date, le lieu et le nombre approximatif d'invités.",
+    "ar": "أخبرونا بالتاريخ والمكان والعدد التقريبي للضيوف."
+  },
+  "st2": {
+    "en": "Get your offer",
+    "fr": "Recevez votre offre",
+    "ar": "استلموا عرضكم"
+  },
+  "st2p": {
+    "en": "We put together a menu and a price that fit your event – with or without alcohol.",
+    "fr": "Nous composons une carte et un prix adaptés à votre événement – avec ou sans alcool.",
+    "ar": "نُعدّ لكم قائمة وسعراً يناسبان مناسبتكم – مع الكحول أو بدونه."
+  },
+  "st3": {
+    "en": "Enjoy the night",
+    "fr": "Profitez de la soirée",
+    "ar": "استمتعوا بالسهرة"
+  },
+  "st3p": {
+    "en": "We arrive, build the bar, mix all night and leave everything clean.",
+    "fr": "Nous arrivons, installons le bar, servons toute la nuit et laissons tout propre.",
+    "ar": "نصل، نركّب البار، نحضّر المشروبات طوال الليل ونترك كل شيء نظيفاً."
+  },
+  "c_h": {
+    "en": "Drink different, glow everywhere",
+    "fr": "Drink different, glow everywhere",
+    "ar": "Drink different, glow everywhere"
+  },
+  "c_p": {
+    "en": "Planning a celebration in Djerba or anywhere in Tunisia? Send us a message – we usually answer the same day.",
+    "fr": "Vous préparez une fête à Djerba ou ailleurs en Tunisie ? Envoyez-nous un message – nous répondons en général le jour même.",
+    "ar": "تحضّرون لحفلة في جربة أو في أي مكان في تونس؟ راسلونا – نجيب عادةً في نفس اليوم."
+  }
+}

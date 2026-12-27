@@ -1,0 +1,45 @@
+{
+  "ab_eye": {
+    "en": "Who we are",
+    "fr": "Qui sommes-nous",
+    "ar": "من نحن"
+  },
+  "ab_h": {
+    "en": "Two bartenders from Djerba, one big idea",
+    "fr": "Deux barmen de Djerba, une grande idée",
+    "ar": "بارمان اثنان من جربة وفكرة كبيرة"
+  },
+  "ab_p1": {
+    "en": "Shake & Glow was born behind the bars of Djerba's hotels. After years of mixing for guests from all over the world, we decided to take our bar on the road – to your wedding, your hotel or your garden.",
+    "fr": "Shake & Glow est né derrière les bars des hôtels de Djerba. Après des années à servir des clients du monde entier, nous avons décidé de prendre la route avec notre bar – jusqu'à votre mariage, votre hôtel ou votre jardin.",
+    "ar": "وُلدت Shake & Glow خلف بارات فنادق جربة. بعد سنوات من تحضير المشروبات لضيوف من كل أنحاء العالم، قرّرنا أن نأخذ بارنا إلى الطريق – إلى عرسكم أو فندقكم أو حديقتكم."
+  },
+  "ab_p2": {
+    "en": "What we stand for: good drinks, good vibes and great memories.",
+    "fr": "Ce qui nous définit : good drinks, good vibes, great memories.",
+    "ar": "شعارنا: مشروبات طيّبة، أجواء جميلة وذكريات لا تُنسى."
+  },
+  "images": {
+    "team1": "/img/team.jpg",
+    "team2": "/img/drinks.jpg",
+    "team3": "/img/service.jpg"
+  },
+  "person1": {
+    "name": "Houssem",
+    "role": {
+      "en": "Bartender & mixologist",
+      "fr": "Barman & mixologue",
+      "ar": "بارمان وخبير كوكتيلات"
+    },
+    "instagram": "houssem_ou_rimi"
+  },
+  "person2": {
+    "name": "Achref",
+    "role": {
+      "en": "Bartender",
+      "fr": "Barman",
+      "ar": "بارمان"
+    },
+    "instagram": "achref_houbres"
+  }
+}

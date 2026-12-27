@@ -1,0 +1,47 @@
+{
+  "s_eye": {
+    "en": "Our signature drinks",
+    "fr": "Nos cocktails signature",
+    "ar": "كوكتيلاتنا المميّزة"
+  },
+  "s_note": {
+    "en": "Classic cocktails, frozen drinks and custom creations on request.",
+    "fr": "Cocktails classiques, boissons glacées et créations sur mesure à la demande.",
+    "ar": "كوكتيلات كلاسيكية، مشروبات مثلّجة وإبداعات خاصة حسب الطلب."
+  },
+  "image": "/img/blue.jpg",
+  "drinks": [
+    {
+      "name": "Mojito",
+      "text": {
+        "en": "White rum, lime, mint, soda",
+        "fr": "Rhum blanc, citron vert, menthe, soda",
+        "ar": "روم أبيض، ليمون أخضر، نعناع، صودا"
+      }
+    },
+    {
+      "name": "Piña Colada",
+      "text": {
+        "en": "Pineapple, coconut cream",
+        "fr": "Ananas, crème de coco",
+        "ar": "أناناس، كريمة جوز الهند"
+      }
+    },
+    {
+      "name": "Blue Lagoon",
+      "text": {
+        "en": "Blue curaçao, lemon, a taste of the sea",
+        "fr": "Curaçao bleu, citron, un goût de mer",
+        "ar": "بلو كوراساو، ليمون، طعم البحر"
+      }
+    },
+    {
+      "name": "Espresso Martini",
+      "text": {
+        "en": "For the late hours",
+        "fr": "Pour les heures tardives",
+        "ar": "للساعات المتأخرة"
+      }
+    }
+  ]
+}

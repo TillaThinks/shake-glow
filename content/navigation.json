@@ -1,0 +1,22 @@
+{
+  "nav_events": {
+    "en": "Events",
+    "fr": "Événements",
+    "ar": "المناسبات"
+  },
+  "nav_menu": {
+    "en": "Menu",
+    "fr": "Carte",
+    "ar": "القائمة"
+  },
+  "nav_gallery": {
+    "en": "Gallery",
+    "fr": "Galerie",
+    "ar": "الصور"
+  },
+  "nav_book": {
+    "en": "Book",
+    "fr": "Réserver",
+    "ar": "احجز"
+  }
+}

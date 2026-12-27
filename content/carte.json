@@ -1,0 +1,123 @@
+{
+  "m_eye": {
+    "en": "Special drinks for all occasions",
+    "fr": "Des boissons spéciales pour toutes les occasions",
+    "ar": "مشروبات مميّزة لكل المناسبات"
+  },
+  "m_h": {
+    "en": "Our alcohol-free cocktails",
+    "fr": "Nos cocktails sans alcool",
+    "ar": "كوكتيلاتنا بدون كحول"
+  },
+  "m_p": {
+    "en": "Fresh fruit, fresh herbs, a lot of love. Every menu can be adapted to your event.",
+    "fr": "Fruits frais, herbes fraîches et beaucoup d'amour. Chaque carte s'adapte à votre événement.",
+    "ar": "فواكه طازجة، أعشاب طازجة والكثير من الحب. يمكن تعديل كل قائمة حسب مناسبتكم."
+  },
+  "drinks": [
+    {
+      "name": "Tropical Glow",
+      "ingredients": {
+        "en": "Mango · passion fruit · lime",
+        "fr": "Mangue · fruit de la passion · citron vert",
+        "ar": "مانجو · فاكهة الباشن · ليمون أخضر"
+      },
+      "note": {
+        "en": "Tropical & exotic",
+        "fr": "Tropical & exotique",
+        "ar": "استوائي ومنعش"
+      }
+    },
+    {
+      "name": "Berry Sunset",
+      "ingredients": {
+        "en": "Strawberry · raspberry · lemon · sparkling water",
+        "fr": "Fraise · framboise · citron · eau pétillante",
+        "ar": "فراولة · توت العليق · ليمون · ماء فوّار"
+      },
+      "note": {
+        "en": "Fruity & refreshing",
+        "fr": "Fruité & rafraîchissant",
+        "ar": "فاكهي ومنعش"
+      }
+    },
+    {
+      "name": "Lemon Mint",
+      "ingredients": {
+        "en": "Lemon · fresh mint · soda",
+        "fr": "Citron · menthe fraîche · eau gazeuse",
+        "ar": "ليمون · نعناع طازج · صودا"
+      },
+      "note": {
+        "en": "Fresh & zesty",
+        "fr": "Frais & acidulé",
+        "ar": "منعش وحامض"
+      }
+    },
+    {
+      "name": "Watermelon Splash",
+      "ingredients": {
+        "en": "Watermelon · lime · mint",
+        "fr": "Pastèque · citron vert · menthe",
+        "ar": "دلّاع · ليمون أخضر · نعناع"
+      },
+      "note": {
+        "en": "Juicy & hydrating",
+        "fr": "Juteux & désaltérant",
+        "ar": "غني بالعصير ومرطّب"
+      }
+    },
+    {
+      "name": "Peach Glow",
+      "ingredients": {
+        "en": "Peach · orange · sparkling water",
+        "fr": "Pêche · orange · eau pétillante",
+        "ar": "خوخ · برتقال · ماء فوّار"
+      },
+      "note": {
+        "en": "Sweet & elegant",
+        "fr": "Doux & élégant",
+        "ar": "حلو وأنيق"
+      }
+    },
+    {
+      "name": "Paradise Mix",
+      "ingredients": {
+        "en": "Pineapple · mango · passion fruit",
+        "fr": "Ananas · mangue · passion",
+        "ar": "أناناس · مانجو · باشن فروت"
+      },
+      "note": {
+        "en": "Tropical & sunny",
+        "fr": "Tropical & ensoleillé",
+        "ar": "استوائي ومشمس"
+      }
+    },
+    {
+      "name": "Midnight Berry",
+      "ingredients": {
+        "en": "Red grape · red berries · lemon",
+        "fr": "Raisin rouge · fruits rouges · citron",
+        "ar": "عنب أحمر · فواكه حمراء · ليمون"
+      },
+      "note": {
+        "en": "Rich & sophisticated",
+        "fr": "Riche & raffiné",
+        "ar": "غني وراقٍ"
+      }
+    },
+    {
+      "name": "Green Fresh",
+      "ingredients": {
+        "en": "Cucumber · mint · lemon",
+        "fr": "Concombre · menthe · citron",
+        "ar": "خيار · نعناع · ليمون"
+      },
+      "note": {
+        "en": "Light & clean",
+        "fr": "Léger & pur",
+        "ar": "خفيف ونقي"
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "ev_eye": {
+    "en": "Your event, our bar",
+    "fr": "Votre événement, notre bar",
+    "ar": "مناسبتكم، بارنا"
+  },
+  "ev_h": {
+    "en": "Wherever you celebrate, we glow with you",
+    "fr": "Où que vous fêtiez, nous brillons avec vous",
+    "ar": "أينما احتفلتم، نتألّق معكم"
+  },
+  "ev_p": {
+    "en": "Our mobile bar comes with everything: counter, glasses, ice, ingredients and two bartenders who love what they do.",
+    "fr": "Notre bar mobile arrive avec tout : comptoir, verres, glace, ingrédients et deux barmen passionnés.",
+    "ar": "يصلكم بارنا المتنقّل بكل ما يلزم: الطاولة، الكؤوس، الثلج، المكوّنات واثنان من البارمان الشغوفين بعملهم."
+  },
+  "o1": {
+    "en": "Weddings",
+    "fr": "Mariages",
+    "ar": "الأعراس"
+  },
+  "o1p": {
+    "en": "Welcome drinks, signature cocktails for the couple and a bar your guests will remember.",
+    "fr": "Cocktails de bienvenue, cocktail signature pour les mariés et un bar dont vos invités se souviendront.",
+    "ar": "مشروبات ترحيب، كوكتيل خاص للعروسين وبار لن ينساه ضيوفكم."
+  },
+  "o2": {
+    "en": "Hotels & events",
+    "fr": "Hôtels & événements",
+    "ar": "الفنادق والفعاليات"
+  },
+  "o2p": {
+    "en": "Theme nights, receptions and company events – professional, elegant and reliable.",
+    "fr": "Soirées à thème, réceptions et événements d'entreprise – professionnel, élégant et fiable.",
+    "ar": "سهرات بطابع خاص، حفلات استقبال وفعاليات الشركات – باحترافية وأناقة."
+  },
+  "o3": {
+    "en": "Pool parties",
+    "fr": "Pool parties",
+    "ar": "حفلات المسبح"
+  },
+  "o3p": {
+    "en": "Frozen drinks, tropical flavours and summer vibes right next to the water.",
+    "fr": "Boissons glacées, saveurs tropicales et ambiance d'été au bord de l'eau.",
+    "ar": "مشروبات مثلّجة، نكهات استوائية وأجواء صيفية بجانب الماء."
+  },
+  "o4": {
+    "en": "Birthdays",
+    "fr": "Anniversaires",
+    "ar": "أعياد الميلاد"
+  },
+  "o4p": {
+    "en": "From a small garden party to a big night – we make it shine.",
+    "fr": "De la petite fête au jardin à la grande soirée – nous la faisons briller.",
+    "ar": "من حفلة صغيرة في الحديقة إلى سهرة كبيرة – نجعلها تتألّق."
+  }
+}

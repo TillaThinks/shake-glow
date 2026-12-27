@@ -1,0 +1,23 @@
+{
+  "hero_eye": {
+    "en": "Mobile cocktail bar · Djerba, Tunisia",
+    "fr": "Bar à cocktails mobile · Djerba, Tunisie",
+    "ar": "بار كوكتيل متنقّل · جربة، تونس"
+  },
+  "hero_lead": {
+    "en": "We bring the bar to you: fresh cocktails, warm service and a glowing atmosphere for weddings, hotels, pool parties and every celebration in Tunisia.",
+    "fr": "Nous apportons le bar chez vous : cocktails frais, service chaleureux et ambiance lumineuse pour mariages, hôtels, pool parties et toutes vos fêtes en Tunisie.",
+    "ar": "نأتي بالبار إليكم: كوكتيلات طازجة، خدمة دافئة وأجواء متألقة لحفلات الأعراس والفنادق وحفلات المسبح وكل مناسباتكم في تونس."
+  },
+  "cta_book": {
+    "en": "Book us on WhatsApp",
+    "fr": "Réserver sur WhatsApp",
+    "ar": "احجز عبر واتساب"
+  },
+  "cta_menu": {
+    "en": "See the menu",
+    "fr": "Voir la carte",
+    "ar": "اطّلع على القائمة"
+  },
+  "image": "/img/neon.jpg"
+}
