@@ -15,7 +15,7 @@ settings:
   content:
     merge: true
   commit:
-    identity: "user"
+    identity: "app"
 content:
   - name: "accueil"
     label: "1. Accueil (haut de page)"
