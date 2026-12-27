@@ -1,6 +1,9 @@
 [build]
   command = "node build.mjs"
   publish = "dist"
+  # Reine Foto-Uploads lösen keine eigene Veröffentlichung aus (spart Credits);
+  # gebaut wird erst, wenn ein Inhalt gespeichert wird, der das Foto benutzt.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- content template.html build.mjs netlify.toml package.json"
 
 [build.environment]
   NODE_VERSION = "22"
